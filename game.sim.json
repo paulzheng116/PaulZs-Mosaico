@@ -1,0 +1,31 @@
+{
+  "schema": "raylib-lite-game-sim/v1",
+  "sources": [
+    "main/game_entry.c",
+    "components/app_game/app_game.c",
+    "components/app_game/app_game_anim.c",
+    "components/app_game/app_game_sense.c",
+    "components/app_launcher/app_shell.c",
+    "components/app_launcher/app_pomo.c",
+    "components/app_launcher/app_fish.c",
+    "components/app_launcher/app_eat.c",
+    "components/app_launcher/app_weather.c",
+    "components/app_launcher/app_dice.c",
+    "components/app_launcher/app_schulte.c",
+    "components/app_launcher/app_timer.c",
+    "components/app_launcher/app_key.c",
+    "components/app_launcher/app_mole.c",
+    "components/app_launcher/app_2048.c",
+    "components/app_launcher/app_maze.c",
+    "components/app_launcher/app_water.c",
+    "components/app_launcher/app_token.c",
+    "components/app_game_runtime/app_game_runtime.c",
+    "components/app_game_runtime/app_game_view.c",
+    "components/app_game_runtime/app_ui_text.c",
+    "components/app_game_runtime/app_ui_view.c",
+    "components/app_game_runtime/app_ui_scenes.c",
+    "components/app_game_runtime/app_ui_view_apps.c",
+    "components/app_game_runtime/app_ui_view_games.c",
+    "components/app_game_runtime/app_ui_view_info.c"
+  ]
+}

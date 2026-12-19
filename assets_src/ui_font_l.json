@@ -1,0 +1,65 @@
+{
+ "image": "ui_font_l.png",
+ "columns": 14,
+ "rows": 1,
+ "output_cell": 76,
+ "alpha_mode": "smooth",
+ "frames": [
+  {
+   "name": "l_002c",
+   "source_index": 0
+  },
+  {
+   "name": "l_002d",
+   "source_index": 1
+  },
+  {
+   "name": "l_002e",
+   "source_index": 2
+  },
+  {
+   "name": "l_0030",
+   "source_index": 3
+  },
+  {
+   "name": "l_0031",
+   "source_index": 4
+  },
+  {
+   "name": "l_0032",
+   "source_index": 5
+  },
+  {
+   "name": "l_0033",
+   "source_index": 6
+  },
+  {
+   "name": "l_0034",
+   "source_index": 7
+  },
+  {
+   "name": "l_0035",
+   "source_index": 8
+  },
+  {
+   "name": "l_0036",
+   "source_index": 9
+  },
+  {
+   "name": "l_0037",
+   "source_index": 10
+  },
+  {
+   "name": "l_0038",
+   "source_index": 11
+  },
+  {
+   "name": "l_0039",
+   "source_index": 12
+  },
+  {
+   "name": "l_003a",
+   "source_index": 13
+  }
+ ]
+}

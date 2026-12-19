@@ -1,0 +1,13 @@
+{
+ "image": "ui_icon.png",
+ "columns": 1,
+ "rows": 1,
+ "output_cell": 136,
+ "alpha_mode": "smooth",
+ "frames": [
+  {
+   "name": "icon_potato",
+   "source_index": 0
+  }
+ ]
+}

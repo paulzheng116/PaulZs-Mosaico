@@ -1,0 +1,95 @@
+{
+  "schema": "mosaico-game-assets/v1",
+  "limit_bytes": 10485760,
+  "atlases": [
+    {
+      "config": "potato_atlas.json",
+      "source": "potato_cells.png",
+      "output": "potato.atlas"
+    },
+    {
+      "config": "ui_font_s.json",
+      "source": "ui_font_s.png",
+      "output": "ui_font_s.atlas"
+    },
+    {
+      "config": "ui_font_m.json",
+      "source": "ui_font_m.png",
+      "output": "ui_font_m.atlas"
+    },
+    {
+      "config": "ui_font_l.json",
+      "source": "ui_font_l.png",
+      "output": "ui_font_l.atlas"
+    },
+    {
+      "config": "ui_font_x.json",
+      "source": "ui_font_x.png",
+      "output": "ui_font_x.atlas"
+    },
+    {
+      "config": "ui_icon.json",
+      "source": "ui_icon.png",
+      "output": "ui_icon.atlas"
+    },
+    {
+      "config": "lock.json",
+      "source": "lock_avatar.png",
+      "output": "lock.atlas"
+    }
+  ],
+  "sounds": [
+    {
+      "source": "fish_kungfu.wav",
+      "output": "fish_kungfu.sound"
+    },
+    {
+      "source": "fish_knock.wav",
+      "output": "fish_knock.sound"
+    },
+    {
+      "source": "reel_tick.wav",
+      "output": "reel_tick.sound"
+    },
+    {
+      "source": "reel_land.wav",
+      "output": "reel_land.sound"
+    },
+    {
+      "source": "dice_shake.wav",
+      "output": "dice_shake.sound"
+    },
+    {
+      "source": "dice_land.wav",
+      "output": "dice_land.sound"
+    },
+    {
+      "source": "drum_kick.wav",
+      "output": "drum_kick.sound"
+    },
+    {
+      "source": "drum_snare.wav",
+      "output": "drum_snare.sound"
+    },
+    {
+      "source": "drum_hat.wav",
+      "output": "drum_hat.sound"
+    },
+    {
+      "source": "drum_clap.wav",
+      "output": "drum_clap.sound"
+    },
+    {
+      "source": "drum_tom.wav",
+      "output": "drum_tom.sound"
+    },
+    {
+      "source": "drum_crash.wav",
+      "output": "drum_crash.sound"
+    },
+    {
+      "source": "timer_ring.wav",
+      "output": "timer_ring.sound"
+    }
+  ]
+}

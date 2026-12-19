@@ -1,0 +1,57 @@
+{
+ "image": "ui_font_x.png",
+ "columns": 12,
+ "rows": 1,
+ "output_cell": 144,
+ "alpha_mode": "opaque",
+ "frames": [
+  {
+   "name": "x_002d",
+   "source_index": 0
+  },
+  {
+   "name": "x_0030",
+   "source_index": 1
+  },
+  {
+   "name": "x_0031",
+   "source_index": 2
+  },
+  {
+   "name": "x_0032",
+   "source_index": 3
+  },
+  {
+   "name": "x_0033",
+   "source_index": 4
+  },
+  {
+   "name": "x_0034",
+   "source_index": 5
+  },
+  {
+   "name": "x_0035",
+   "source_index": 6
+  },
+  {
+   "name": "x_0036",
+   "source_index": 7
+  },
+  {
+   "name": "x_0037",
+   "source_index": 8
+  },
+  {
+   "name": "x_0038",
+   "source_index": 9
+  },
+  {
+   "name": "x_0039",
+   "source_index": 10
+  },
+  {
+   "name": "x_003a",
+   "source_index": 11
+  }
+ ]
+}

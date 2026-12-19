@@ -1,0 +1,13 @@
+{
+ "image": "lock_avatar.png",
+ "columns": 1,
+ "rows": 1,
+ "output_cell": 240,
+ "alpha_mode": "opaque",
+ "frames": [
+  {
+   "name": "lock_avatar",
+   "source_index": 0
+  }
+ ]
+}
