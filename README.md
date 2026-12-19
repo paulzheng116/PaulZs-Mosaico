@@ -1,6 +1,14 @@
 # Mosaico · Potato
 
-ESP-Mosaico 桌宠、小游戏和 Grok 实时语音。按 AI 键唤起 Potato，Mac 端的[语音桥接](tools/README.md)支持系统 HTTP CONNECT 代理。请仅在可信局域网运行。Token 用量依赖 [Passport 服务](https://github.com/paulzheng116/ai-passport-launcher/blob/main/tools/passport_bridge.py)。
+ESP-Mosaico 桌宠、小游戏和 Grok 实时语音。按 AI 键唤起 Potato，Mac 端的[语音桥接](tools/README.md)支持系统 HTTP CONNECT 代理。请仅在可信局域网运行。Token 用量依赖 [Passport 服务](https://github.com/paulzheng116/PaulZs-AI-Passport-Launcher/blob/main/tools/passport_bridge.py)。
+
+<p align="center">
+  <img src="screenshots/potato.png" width="32%" alt="Potato 桌宠">
+  <img src="screenshots/home.png" width="32%" alt="应用首页">
+  <img src="screenshots/maze.png" width="32%" alt="重力迷宫">
+  <br>
+  <sub>桌宠、应用首页与重力迷宫（模拟器截图）</sub>
+</p>
 
 ## 安装到开发工作区
 
@@ -8,7 +16,7 @@ ESP-Mosaico 桌宠、小游戏和 Grok 实时语音。按 AI 键唤起 Potato，
     cd esp-mosaico-vibe
     git checkout 1fbf0f704e8a30d2acdc7d4416d5895cfc96dd45
     git submodule update --init --recursive
-    git clone https://github.com/paulzheng116/mosaico.git projects/potato
+    git clone https://github.com/paulzheng116/PaulZs-Mosaico.git projects/potato
     python -m pip install Pillow
     python projects/potato/assets_src/prepare_potato_cells.py
 
