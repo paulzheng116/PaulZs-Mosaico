@@ -11,6 +11,7 @@
     {
       "label": "com.paulz.potato-grok-bridge",
       "name": "Grok 桥接",
+      "name_en": "Grok Bridge",
       "port": 47823,
       "log": "~/Library/Logs/potato-grok-bridge.log",
       "usage": {
@@ -19,11 +20,13 @@
         "scale": 0.016666666666666666,
         "date": "date",
         "digits": 1,
-        "format": "今天已用 {value} / {limit} 分钟"
+        "format": "今天已用 {value} / {limit} 分钟",
+        "format_en": "{value} / {limit} min used today"
       },
       "limit": {
         "argument": "--daily-minutes",
         "format": "每日上限 {value} 分钟",
+        "format_en": "Daily limit {value} min",
         "default": 30,
         "min": 10,
         "max": 240,
@@ -34,6 +37,7 @@
     {
       "label": "com.paulz.passport-bridge",
       "name": "Passport 小服务",
+      "name_en": "Passport Service",
       "port": 47822,
       "log": "~/Library/Logs/passport-bridge.log",
       "usage": {
@@ -41,6 +45,7 @@
         "value": "views.0.total",
         "compact": true,
         "format": "今天 {value} tokens",
+        "format_en": "{value} tokens today",
         "every": 60
       },
       "activity": {"start": "小服务已启动", "requests": true}
