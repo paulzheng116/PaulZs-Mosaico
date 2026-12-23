@@ -28,12 +28,7 @@ PROJECT = HERE.parent
 HEADER = PROJECT / "components/app_game_runtime/private/ui_glyphs.h"
 LAUNCHER = PROJECT / "components/app_launcher"
 RUNTIME = PROJECT / "components/app_game_runtime"
-FONT_CANDIDATES = [
-    Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/Design/Design-Share/"
-    "Pauls Font.rightfontlibrary/fonts/N/Noto Sans CJK SC Medium/NotoSansCJKsc-Medium.otf",
-    Path.home() / "DEV/Hardware/ai-passport/managed_components/lvgl__lvgl/scripts/built_in_font/"
-    "SourceHanSansSC-Normal.otf",
-]
+FONT_CANDIDATES = [HERE / "NotoSansCJKsc-Medium.otf"]   # Not in the repo; or pass --font.
 DIGITS = "0123456789"
 # M-size strings that live outside app_eat.c / app_weather.c (keep in sync with
 # app_ui_view.c: tile labels and weather status lines).

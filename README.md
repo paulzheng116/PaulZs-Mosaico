@@ -1,6 +1,6 @@
 # Mosaico · Potato
 
-ESP-Mosaico 桌宠、小游戏和 Grok 实时语音。按 AI 键唤起 Potato，Mac 端的[语音桥接](tools/README.md)支持系统 HTTP CONNECT 代理。请仅在可信局域网运行。Token 用量依赖 [Passport 服务](https://github.com/paulzheng116/PaulZs-AI-Passport-Launcher/blob/main/tools/passport_bridge.py)。
+ESP-Mosaico 桌宠、小游戏和 Grok 实时语音。按 AI 键唤起 Potato，Mac 端的[语音桥接](tools/README.md)支持系统 HTTP CONNECT 代理。请仅在可信局域网运行。Token 用量页由同目录的 [`passport_bridge.py`](tools/README.md#passport_bridgepy--mac-data-service-for-the-token-page) 提供数据。
 
 <p align="center">
   <img src="screenshots/potato.png" width="32%" alt="Potato 桌宠">
@@ -35,7 +35,7 @@ before packing (`potato_atlas.json`, 73 opaque frames, about 6.6 MiB embedded).
 The device boots into a lock screen (swipe up) and then a Home screen with
 2x2 tiles over four pages: Potato, clock + weather (Shenzhen Nanshan,
 Open-Meteo), pomodoro, wooden fish, what-to-eat, dice, drum pads, Schulte grid,
-timer, drink water, token usage (needs `passport_bridge.py` running on a Mac
+timer, drink water, token usage (needs `tools/passport_bridge.py` running on a Mac
 on the same Wi-Fi), whack-a-mole, 2048 and a tilt maze. Swipe up from the bottom edge to return Home. Chinese text uses
 glyph atlases rendered from Noto Sans CJK SC Medium by
 `assets_src/make_ui_glyphs.py` (about 2.2 MiB; outputs are committed).
@@ -83,6 +83,7 @@ UART0 console pins at 115200 baud. Separate build directories keep each generate
   receives the blocks (Grok push-to-talk) and it returns the shared clock pins to the speaker.
 - `components/app_grok`: device-only Grok link (bridge discovery, uplink/downlink audio, speaker).
 - `tools/grok_bridge.py`: Mac bridge to the xAI realtime voice API (standard library only).
+- `tools/passport_bridge.py`: Mac data service for the token page (standard library only).
 - `components/app_game_runtime/private/game_config.h`: identity, pixel dimensions
   and tick frequency; never included by another component.
 - `main/game_entry.c`: selects the adapter for the unchanged Engine module ABI.

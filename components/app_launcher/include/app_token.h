@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: Apache-2.0
 #pragma once
-/* AI token usage view model, fed by the Mac bridge (ai-passport
- * tools/passport_bridge.py, GET /v1/token) through the device network service.
+/* AI token usage view model, fed by the Mac bridge
+ * (tools/passport_bridge.py, GET /v1/token) through the device network service.
  * Pure data, the response parser and number formatting. */
 #include <stdbool.h>
 #include <stddef.h>

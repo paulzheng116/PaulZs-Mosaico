@@ -13,7 +13,7 @@ Device-only network service (the Host simulator never builds it).
   in 10 s until the first success, then in 60 s.
 
 - While the token usage page is shown (`app_net_set_token_active(true)`), listens
-  for the Mac bridge's UDP beacon on port 47821 (`ai-passport/tools/passport_bridge.py`,
+  for the Mac bridge's UDP beacon on port 47821 (`tools/passport_bridge.py`,
   `{"svc":"passport-bridge","port":N}` every 3 s) and fetches `http://<mac>:N/v1/token`
   right away, every 60 s, on `app_net_request_token_refresh()`, or 15 s after a
   failure. A bridge silent for 15 s counts as lost. The socket closes when the page does.

@@ -1,0 +1,49 @@
+{
+  "devices": [
+    {
+      "id": "mosaico",
+      "name": "Mosaico",
+      "mac": "AA:BB:CC:DD:EE:FF",
+      "services": ["com.paulz.potato-grok-bridge", "com.paulz.passport-bridge"]
+    }
+  ],
+  "services": [
+    {
+      "label": "com.paulz.potato-grok-bridge",
+      "name": "Grok 桥接",
+      "port": 47823,
+      "log": "~/Library/Logs/potato-grok-bridge.log",
+      "usage": {
+        "file": "~/.config/potato-grok/usage.json",
+        "value": "seconds",
+        "scale": 0.016666666666666666,
+        "date": "date",
+        "digits": 1,
+        "format": "今天已用 {value} / {limit} 分钟"
+      },
+      "limit": {
+        "argument": "--daily-minutes",
+        "format": "每日上限 {value} 分钟",
+        "default": 30,
+        "min": 10,
+        "max": 240,
+        "step": 10
+      },
+      "activity": {"start": "桥接已启动", "online": "Potato 已连接", "offline": "Potato 断开了"}
+    },
+    {
+      "label": "com.paulz.passport-bridge",
+      "name": "Passport 小服务",
+      "port": 47822,
+      "log": "~/Library/Logs/passport-bridge.log",
+      "usage": {
+        "url": "http://127.0.0.1:47822/v1/token",
+        "value": "views.0.total",
+        "compact": true,
+        "format": "今天 {value} tokens",
+        "every": 60
+      },
+      "activity": {"start": "小服务已启动", "requests": true}
+    }
+  ]
+}

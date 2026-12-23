@@ -43,7 +43,7 @@ enum {
     STOP_WAIT_MS = 3000,
     STOP_POLL_MS = 50,
     WMO_MAX = 99,
-    /* Mac bridge (ai-passport tools/passport_bridge.py): a UDP beacon every 3 s
+    /* Mac bridge (tools/passport_bridge.py): a UDP beacon every 3 s
      * names its HTTP port; usage comes from GET /v1/token. */
     BEACON_PORT = 47821,
     BEACON_BUFFER_BYTES = 96,    /* The beacon is about 50 bytes of JSON. */

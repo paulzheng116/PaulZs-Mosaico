@@ -105,6 +105,36 @@ returns 24 kHz mono PCM16 in frames of at most 100 ms. Every TALK/SEND/CANCEL,
 answer frame and error carries the board's turn number, so audio from a
 cancelled turn is dropped.
 
+## passport_bridge.py — Mac data service for the token page
+
+The token page shows how many tokens Claude Code and Codex used on this Mac. The
+service sums the local logs (numbers only, no conversation text) and serves them
+at `GET /v1/token` on port 47822. Standard library only:
+
+```sh
+python3 tools/passport_bridge.py --no-eventkit
+```
+
+`--no-eventkit` keeps it away from Calendar and Reminders, which this firmware
+does not use. The same file can also serve weather, calendar and reminders to
+other boards; one running copy per Mac is enough. There is no authentication, so
+run it on a trusted LAN only.
+
+The board finds the Mac through a UDP broadcast on port 47821 every 3 s. If the
+page keeps saying 「请在 Mac 上开小服务」 while the service is running, the broadcast
+is not reaching the board; send it a copy directly:
+
+```sh
+python3 tools/passport_bridge.py --no-eventkit --notify AA:BB:CC:DD:EE:FF@192.168.1.23
+```
+
+## hardware-hub/ (optional)
+
+`mosaico.json` describes this board and its two services for
+[Hardware Hub](https://github.com/paulzheng116/PaulZs-Hardware-Hub), a macOS menu
+bar status panel. Copy it to `~/.config/hardware-hub/` and fill in the board's
+MAC. Nothing here depends on it.
+
 ## quality/
 
 Format rules, project policy and hook setup.
